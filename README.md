@@ -1,41 +1,13 @@
-# Wave Packet Simulation
+## Project Screenshots
 
-An interactive web application designed to visualize and explore
-Gaussian wave packets, wave propagation and the principle of
-superposition through dynamic simulations.
+### Main Interface
+![Main Interface](Images/001a4044-6142-4d8a-992e-2e4b4ada4837.jpeg)
 
-## Project Overview
+### Gaussian Wave Simulation
+![Gaussian Wave Simulation](Images/0cece159-1b25-42d9-bed5-f87ef387ff25.jpeg)
 
-This project demonstrates the behaviour of wave packets through
-interactive visualizations, helping users understand wave formation,
-interference and superposition.
+### Three-Wave Superposition
+![Wave Superposition](Images/26fad2df-e20b-492d-af8f-05ba3b98da99.jpeg)
 
-## Features
-
-- Gaussian wave packet simulation
-- Visualization of wave propagation
-- Superposition of multiple waves
-- Interactive simulation interface
-- Theoretical explanations and working demonstrations
-
-## Project Structure
-
-- `app.py` – Application entry point
-- `main_app.py` – Main application interface
-- `wave_packet_core.py` – Core wave simulation logic
-- `pages/` – Additional application pages
-
-## Technologies Used
-
-- Python
-- Streamlit
-- Numerical computation
-- Interactive data visualization
-
-## Project Category
-
-Physics Simulation | Scientific Computing | Web Development
-
-## Author
-
-Joseph Tojen
+### Theory and Working
+![Theory and Working](Images/374acb97-3035-4c4e-92fa-5bb5b4eb28ff.jpeg)
